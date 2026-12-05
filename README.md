@@ -8,16 +8,16 @@ Code and experiment materials for the manuscript:
 > Weizuo Liu, Jingshuai Yang  
 > School of Automobile, Chang'an University
 
-The repository contains the EMS-based online 3D packing algorithms, the active bin strategy (ABS), the adaptive weight controller (AWC), experiment grids, selected experiment logs and results.
+The repository contains the EMS-based online 3D packing algorithms, the active bin strategy (ABS), the adaptive weight controller (AWC), experiment grids, and the experiment logs used for the results reported in the paper.
 
 ## Repository scope
 
-Included:
+Included, limited to code and data used in the paper:
 
 - `src/bpp/`：EMS, EP and HM algorithms, feasibility and stability checks, metrics, dataset generators, simulation utilities.
 - `scripts/`：experiment runner, statistical analysis, paper figure scripts, simulation scripts.
 - `experiments/`：fixed-seed datasets, experiment grids, generators.
-- `outputs/exps/`：selected JSONL logs and summary tables used for the manuscript.
+- `outputs/exps/`：JSONL experiment logs used for the results reported in the paper.
 - `tests/`：unit and golden tests.
 
 Not included:
@@ -71,18 +71,13 @@ python scripts/make_graphical_abstract.py
 
 | File | Purpose |
 |---|---|
-| `experiments/grids/x0_base.json` | Base EMS experiment |
-| `experiments/grids/x1a_abs.json` | ABS comparison |
-| `experiments/grids/x1b_awc.json` | AWC comparison |
-| `experiments/grids/x2_eta_m.json` | AWC learning-rate/window grid |
-| `experiments/grids/x3_kmax.json` | K_max sensitivity, 128 items |
-| `experiments/grids/x3_kmax_large.json` | K_max sensitivity, 640 items |
-| `experiments/grids/x4_fixed_tuning.json` | Fixed-weight profiles |
-| `experiments/grids/timing_x3_kmax_large.json` | Controlled timing run for Table 4/7 |
-| `outputs/exps/main_summary.md` | Main-result summary |
-| `outputs/exps/paired_stats.md` | Paired statistics |
-| `outputs/exps/sensitivity_summary.md` | Sensitivity summary |
-| `outputs/exps/simulation_summary.md` | Dynamic-stacking summary |
+| `experiments/grids/x0_base_all.json` | Base algorithm comparison (Table 4) |
+| `experiments/grids/x1a_abs.json` | ABS comparison (Table 5) |
+| `experiments/grids/x1b_awc.json` | AWC comparison (Table 6) |
+| `experiments/grids/x2_eta_m.json` | AWC learning-rate/window grid (Appendix A) |
+| `experiments/grids/x3_kmax_large.json` | K_max sensitivity, 640 items (Table 8) |
+| `experiments/grids/x4_fixed_tuning.json` | Fixed-weight profiles (Appendix A) |
+| `experiments/grids/timing_x3_kmax_large.json` | Controlled timing run for Table 8 |
 
 ## Tests
 
