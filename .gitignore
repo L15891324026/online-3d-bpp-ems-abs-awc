@@ -38,3 +38,16 @@ all_packages.txt
 APP_README.md
 scripts/build_exe.bat
 scripts/start_app.bat
+# Local-only working material not part of the public paper release
+paper/README.md
+paper/revision/figures/
+experiments/archive/
+experiments/datasets/archive_seed42/
+experiments/grids/archive/
+experiments/grids/x3_kmax_large_scan*.json
+scripts/analyze_multiobjective.py
+scripts/main_ems.py
+scripts/main_ep.py
+scripts/main_hm.py
+scripts/stat_packing_results.py
+src/bpp/app.py
