@@ -6,7 +6,7 @@ Code and experiment materials for the manuscript:
 > Weizuo Liu, Jingshuai Yang  
 > School of Automobile, Chang'an University
 
-The repository contains the EMS-based online 3D packing algorithms, the active bin strategy (ABS), the adaptive weight controller (AWC), experiment grids, selected experiment logs and results, and the final manuscript figures.
+The repository contains the EMS-based online 3D packing algorithms, the active bin strategy (ABS), the adaptive weight controller (AWC), experiment grids, selected experiment logs and results.
 
 ## Repository scope
 
@@ -17,7 +17,6 @@ Included:
 - `experiments/`：fixed-seed datasets, experiment grids, generators.
 - `outputs/exps/`：selected JSONL logs and summary tables used for the manuscript.
 - `tests/`：unit and golden tests.
-- `paper/revision/final/`：English manuscript, figures and source data tables.
 
 Not included:
 
@@ -82,14 +81,6 @@ python scripts/make_graphical_abstract.py
 | `outputs/exps/paired_stats.md` | Paired statistics |
 | `outputs/exps/sensitivity_summary.md` | Sensitivity summary |
 | `outputs/exps/simulation_summary.md` | Dynamic-stacking summary |
-
-## Manuscript
-
-- `paper/revision/final/manuscript_en.md`
-- `paper/revision/final/manuscript_en.docx`
-- `paper/revision/final/figures/`
-- `paper/revision/final/data/benchmark_ablation.xlsx`
-- `paper/revision/final/data/sensitivity_analysis.xlsx`
 
 ## Tests
 
