@@ -1,0 +1,101 @@
+{
+  "datasets": [
+    {
+      "id": "recut_p0.50_s46",
+      "generator": "precut",
+      "items_path": "experiments/datasets/dataset_p0.50.json",
+      "n": 64,
+      "M": 2,
+      "seed_cut": 46,
+      "bin_size": [
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "algorithms": [
+    {
+      "id": "fixed-default",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": false,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "fixed-space",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": false,
+        "use_abs": true,
+        "awc_init": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "fixed-stability",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": false,
+        "use_abs": true,
+        "awc_init": [
+          0.4,
+          0.4,
+          0.2
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "fixed-interference",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": false,
+        "use_abs": true,
+        "awc_init": [
+          0.4,
+          0.2,
+          0.4
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    }
+  ],
+  "shuffle_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "output": "outputs/exps/x4_fixed_tuning.jsonl",
+  "workers": 8
+}

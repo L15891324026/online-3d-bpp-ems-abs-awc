@@ -1,0 +1,1684 @@
+[
+  {
+    "bin_id": 1,
+    "utilization": 0.745716,
+    "items": [
+      {
+        "item_id": 1,
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "orientation": [
+          41,
+          10,
+          42
+        ]
+      },
+      {
+        "item_id": 2,
+        "position": [
+          41,
+          0,
+          0
+        ],
+        "orientation": [
+          41,
+          35,
+          12
+        ]
+      },
+      {
+        "item_id": 3,
+        "position": [
+          0,
+          10,
+          0
+        ],
+        "orientation": [
+          41,
+          15,
+          12
+        ]
+      },
+      {
+        "item_id": 4,
+        "position": [
+          82,
+          0,
+          0
+        ],
+        "orientation": [
+          18,
+          42,
+          18
+        ]
+      },
+      {
+        "item_id": 5,
+        "position": [
+          0,
+          25,
+          0
+        ],
+        "orientation": [
+          22,
+          10,
+          36
+        ]
+      },
+      {
+        "item_id": 6,
+        "position": [
+          41,
+          35,
+          0
+        ],
+        "orientation": [
+          27,
+          50,
+          20
+        ]
+      },
+      {
+        "item_id": 7,
+        "position": [
+          22,
+          25,
+          0
+        ],
+        "orientation": [
+          19,
+          45,
+          11
+        ]
+      },
+      {
+        "item_id": 8,
+        "position": [
+          41,
+          0,
+          12
+        ],
+        "orientation": [
+          36,
+          34,
+          22
+        ]
+      },
+      {
+        "item_id": 9,
+        "position": [
+          41,
+          0,
+          34
+        ],
+        "orientation": [
+          36,
+          31,
+          17
+        ]
+      },
+      {
+        "item_id": 10,
+        "position": [
+          0,
+          35,
+          0
+        ],
+        "orientation": [
+          18,
+          42,
+          18
+        ]
+      },
+      {
+        "item_id": 11,
+        "position": [
+          22,
+          25,
+          11
+        ],
+        "orientation": [
+          17,
+          45,
+          10
+        ]
+      },
+      {
+        "item_id": 12,
+        "position": [
+          68,
+          42,
+          0
+        ],
+        "orientation": [
+          26,
+          45,
+          10
+        ]
+      },
+      {
+        "item_id": 13,
+        "position": [
+          0,
+          10,
+          12
+        ],
+        "orientation": [
+          10,
+          12,
+          34
+        ]
+      },
+      {
+        "item_id": 14,
+        "position": [
+          10,
+          10,
+          12
+        ],
+        "orientation": [
+          22,
+          12,
+          46
+        ]
+      },
+      {
+        "item_id": 15,
+        "position": [
+          39,
+          35,
+          20
+        ],
+        "orientation": [
+          35,
+          26,
+          10
+        ]
+      },
+      {
+        "item_id": 16,
+        "position": [
+          0,
+          35,
+          18
+        ],
+        "orientation": [
+          13,
+          45,
+          42
+        ]
+      },
+      {
+        "item_id": 17,
+        "position": [
+          13,
+          35,
+          21
+        ],
+        "orientation": [
+          24,
+          36,
+          28
+        ]
+      },
+      {
+        "item_id": 18,
+        "position": [
+          0,
+          0,
+          58
+        ],
+        "orientation": [
+          41,
+          35,
+          12
+        ]
+      },
+      {
+        "item_id": 19,
+        "position": [
+          0,
+          80,
+          0
+        ],
+        "orientation": [
+          36,
+          11,
+          34
+        ]
+      },
+      {
+        "item_id": 20,
+        "position": [
+          0,
+          0,
+          70
+        ],
+        "orientation": [
+          10,
+          13,
+          22
+        ]
+      },
+      {
+        "item_id": 21,
+        "position": [
+          41,
+          0,
+          51
+        ],
+        "orientation": [
+          37,
+          19,
+          36
+        ]
+      },
+      {
+        "item_id": 22,
+        "position": [
+          10,
+          0,
+          70
+        ],
+        "orientation": [
+          31,
+          36,
+          17
+        ]
+      },
+      {
+        "item_id": 23,
+        "position": [
+          37,
+          35,
+          30
+        ],
+        "orientation": [
+          31,
+          26,
+          33
+        ]
+      },
+      {
+        "item_id": 24,
+        "position": [
+          39,
+          61,
+          20
+        ],
+        "orientation": [
+          31,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 25,
+        "position": [
+          22,
+          35,
+          49
+        ],
+        "orientation": [
+          14,
+          14,
+          20
+        ]
+      },
+      {
+        "item_id": 26,
+        "position": [
+          39,
+          61,
+          40
+        ],
+        "orientation": [
+          31,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 27,
+        "position": [
+          10,
+          0,
+          87
+        ],
+        "orientation": [
+          41,
+          15,
+          12
+        ]
+      },
+      {
+        "item_id": 28,
+        "position": [
+          41,
+          31,
+          63
+        ],
+        "orientation": [
+          41,
+          35,
+          18
+        ]
+      },
+      {
+        "item_id": 29,
+        "position": [
+          13,
+          49,
+          49
+        ],
+        "orientation": [
+          22,
+          18,
+          46
+        ]
+      },
+      {
+        "item_id": 30,
+        "position": [
+          35,
+          66,
+          60
+        ],
+        "orientation": [
+          36,
+          31,
+          20
+        ]
+      },
+      {
+        "item_id": 31,
+        "position": [
+          0,
+          15,
+          87
+        ],
+        "orientation": [
+          42,
+          33,
+          11
+        ]
+      },
+      {
+        "item_id": 32,
+        "position": [
+          78,
+          0,
+          18
+        ],
+        "orientation": [
+          22,
+          35,
+          36
+        ]
+      },
+      {
+        "item_id": 33,
+        "position": [
+          74,
+          42,
+          10
+        ],
+        "orientation": [
+          22,
+          36,
+          22
+        ]
+      },
+      {
+        "item_id": 34,
+        "position": [
+          42,
+          31,
+          81
+        ],
+        "orientation": [
+          45,
+          42,
+          17
+        ]
+      },
+      {
+        "item_id": 35,
+        "position": [
+          51,
+          0,
+          87
+        ],
+        "orientation": [
+          45,
+          22,
+          12
+        ]
+      },
+      {
+        "item_id": 36,
+        "position": [
+          77,
+          35,
+          32
+        ],
+        "orientation": [
+          22,
+          45,
+          12
+        ]
+      },
+      {
+        "item_id": 39,
+        "position": [
+          41,
+          19,
+          51
+        ],
+        "orientation": [
+          31,
+          10,
+          33
+        ]
+      },
+      {
+        "item_id": 40,
+        "position": [
+          0,
+          48,
+          60
+        ],
+        "orientation": [
+          11,
+          36,
+          34
+        ]
+      },
+      {
+        "item_id": 42,
+        "position": [
+          87,
+          35,
+          44
+        ],
+        "orientation": [
+          10,
+          45,
+          47
+        ]
+      },
+      {
+        "item_id": 44,
+        "position": [
+          13,
+          71,
+          34
+        ],
+        "orientation": [
+          18,
+          28,
+          34
+        ]
+      },
+      {
+        "item_id": 47,
+        "position": [
+          22,
+          22,
+          21
+        ],
+        "orientation": [
+          10,
+          12,
+          34
+        ]
+      },
+      {
+        "item_id": 48,
+        "position": [
+          70,
+          87,
+          0
+        ],
+        "orientation": [
+          22,
+          10,
+          36
+        ]
+      },
+      {
+        "item_id": 56,
+        "position": [
+          11,
+          73,
+          80
+        ],
+        "orientation": [
+          50,
+          27,
+          20
+        ]
+      },
+      {
+        "item_id": 57,
+        "position": [
+          87,
+          22,
+          54
+        ],
+        "orientation": [
+          10,
+          12,
+          34
+        ]
+      },
+      {
+        "item_id": 58,
+        "position": [
+          36,
+          85,
+          0
+        ],
+        "orientation": [
+          22,
+          14,
+          20
+        ]
+      },
+      {
+        "item_id": 60,
+        "position": [
+          71,
+          87,
+          36
+        ],
+        "orientation": [
+          26,
+          10,
+          37
+        ]
+      },
+      {
+        "item_id": 63,
+        "position": [
+          71,
+          87,
+          73
+        ],
+        "orientation": [
+          26,
+          13,
+          22
+        ]
+      },
+      {
+        "item_id": 69,
+        "position": [
+          78,
+          0,
+          54
+        ],
+        "orientation": [
+          14,
+          19,
+          20
+        ]
+      },
+      {
+        "item_id": 71,
+        "position": [
+          61,
+          73,
+          80
+        ],
+        "orientation": [
+          14,
+          14,
+          20
+        ]
+      },
+      {
+        "item_id": 77,
+        "position": [
+          70,
+          35,
+          44
+        ],
+        "orientation": [
+          17,
+          45,
+          11
+        ]
+      },
+      {
+        "item_id": 88,
+        "position": [
+          0,
+          84,
+          34
+        ],
+        "orientation": [
+          12,
+          10,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "bin_id": 2,
+    "utilization": 0.777752,
+    "items": [
+      {
+        "item_id": 37,
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "orientation": [
+          50,
+          28,
+          20
+        ]
+      },
+      {
+        "item_id": 38,
+        "position": [
+          50,
+          0,
+          0
+        ],
+        "orientation": [
+          36,
+          31,
+          10
+        ]
+      },
+      {
+        "item_id": 41,
+        "position": [
+          0,
+          28,
+          0
+        ],
+        "orientation": [
+          41,
+          35,
+          18
+        ]
+      },
+      {
+        "item_id": 43,
+        "position": [
+          0,
+          28,
+          18
+        ],
+        "orientation": [
+          45,
+          42,
+          10
+        ]
+      },
+      {
+        "item_id": 45,
+        "position": [
+          0,
+          63,
+          0
+        ],
+        "orientation": [
+          28,
+          37,
+          10
+        ]
+      },
+      {
+        "item_id": 46,
+        "position": [
+          0,
+          0,
+          20
+        ],
+        "orientation": [
+          14,
+          22,
+          46
+        ]
+      },
+      {
+        "item_id": 49,
+        "position": [
+          14,
+          0,
+          20
+        ],
+        "orientation": [
+          35,
+          26,
+          27
+        ]
+      },
+      {
+        "item_id": 50,
+        "position": [
+          41,
+          31,
+          0
+        ],
+        "orientation": [
+          42,
+          37,
+          10
+        ]
+      },
+      {
+        "item_id": 51,
+        "position": [
+          28,
+          68,
+          0
+        ],
+        "orientation": [
+          36,
+          32,
+          10
+        ]
+      },
+      {
+        "item_id": 52,
+        "position": [
+          0,
+          70,
+          10
+        ],
+        "orientation": [
+          45,
+          22,
+          10
+        ]
+      },
+      {
+        "item_id": 53,
+        "position": [
+          50,
+          0,
+          10
+        ],
+        "orientation": [
+          37,
+          42,
+          10
+        ]
+      },
+      {
+        "item_id": 54,
+        "position": [
+          14,
+          0,
+          47
+        ],
+        "orientation": [
+          35,
+          22,
+          36
+        ]
+      },
+      {
+        "item_id": 55,
+        "position": [
+          0,
+          70,
+          20
+        ],
+        "orientation": [
+          45,
+          25,
+          10
+        ]
+      },
+      {
+        "item_id": 59,
+        "position": [
+          0,
+          22,
+          28
+        ],
+        "orientation": [
+          10,
+          45,
+          47
+        ]
+      },
+      {
+        "item_id": 61,
+        "position": [
+          87,
+          0,
+          0
+        ],
+        "orientation": [
+          13,
+          45,
+          42
+        ]
+      },
+      {
+        "item_id": 62,
+        "position": [
+          49,
+          0,
+          20
+        ],
+        "orientation": [
+          36,
+          10,
+          30
+        ]
+      },
+      {
+        "item_id": 64,
+        "position": [
+          10,
+          26,
+          28
+        ],
+        "orientation": [
+          18,
+          42,
+          28
+        ]
+      },
+      {
+        "item_id": 65,
+        "position": [
+          0,
+          0,
+          83
+        ],
+        "orientation": [
+          45,
+          22,
+          10
+        ]
+      },
+      {
+        "item_id": 66,
+        "position": [
+          49,
+          10,
+          20
+        ],
+        "orientation": [
+          33,
+          42,
+          11
+        ]
+      },
+      {
+        "item_id": 67,
+        "position": [
+          28,
+          26,
+          28
+        ],
+        "orientation": [
+          10,
+          41,
+          42
+        ]
+      },
+      {
+        "item_id": 68,
+        "position": [
+          45,
+          42,
+          10
+        ],
+        "orientation": [
+          42,
+          45,
+          10
+        ]
+      },
+      {
+        "item_id": 70,
+        "position": [
+          38,
+          26,
+          31
+        ],
+        "orientation": [
+          45,
+          26,
+          10
+        ]
+      },
+      {
+        "item_id": 72,
+        "position": [
+          64,
+          68,
+          0
+        ],
+        "orientation": [
+          36,
+          32,
+          10
+        ]
+      },
+      {
+        "item_id": 73,
+        "position": [
+          38,
+          26,
+          41
+        ],
+        "orientation": [
+          11,
+          22,
+          46
+        ]
+      },
+      {
+        "item_id": 74,
+        "position": [
+          49,
+          10,
+          31
+        ],
+        "orientation": [
+          36,
+          14,
+          30
+        ]
+      },
+      {
+        "item_id": 75,
+        "position": [
+          10,
+          22,
+          56
+        ],
+        "orientation": [
+          18,
+          28,
+          34
+        ]
+      },
+      {
+        "item_id": 76,
+        "position": [
+          0,
+          68,
+          30
+        ],
+        "orientation": [
+          36,
+          32,
+          24
+        ]
+      },
+      {
+        "item_id": 78,
+        "position": [
+          0,
+          22,
+          90
+        ],
+        "orientation": [
+          36,
+          31,
+          10
+        ]
+      },
+      {
+        "item_id": 79,
+        "position": [
+          49,
+          0,
+          61
+        ],
+        "orientation": [
+          37,
+          23,
+          36
+        ]
+      },
+      {
+        "item_id": 80,
+        "position": [
+          45,
+          52,
+          20
+        ],
+        "orientation": [
+          45,
+          25,
+          10
+        ]
+      },
+      {
+        "item_id": 81,
+        "position": [
+          38,
+          52,
+          30
+        ],
+        "orientation": [
+          41,
+          20,
+          12
+        ]
+      },
+      {
+        "item_id": 82,
+        "position": [
+          10,
+          50,
+          56
+        ],
+        "orientation": [
+          14,
+          22,
+          20
+        ]
+      },
+      {
+        "item_id": 83,
+        "position": [
+          49,
+          24,
+          41
+        ],
+        "orientation": [
+          37,
+          23,
+          36
+        ]
+      },
+      {
+        "item_id": 84,
+        "position": [
+          0,
+          72,
+          54
+        ],
+        "orientation": [
+          37,
+          28,
+          10
+        ]
+      },
+      {
+        "item_id": 85,
+        "position": [
+          86,
+          0,
+          42
+        ],
+        "orientation": [
+          13,
+          26,
+          22
+        ]
+      },
+      {
+        "item_id": 86,
+        "position": [
+          0,
+          72,
+          64
+        ],
+        "orientation": [
+          45,
+          17,
+          10
+        ]
+      },
+      {
+        "item_id": 87,
+        "position": [
+          38,
+          48,
+          42
+        ],
+        "orientation": [
+          36,
+          34,
+          22
+        ]
+      },
+      {
+        "item_id": 89,
+        "position": [
+          0,
+          53,
+          76
+        ],
+        "orientation": [
+          37,
+          28,
+          24
+        ]
+      },
+      {
+        "item_id": 90,
+        "position": [
+          45,
+          77,
+          20
+        ],
+        "orientation": [
+          36,
+          17,
+          20
+        ]
+      },
+      {
+        "item_id": 91,
+        "position": [
+          45,
+          82,
+          40
+        ],
+        "orientation": [
+          45,
+          10,
+          42
+        ]
+      },
+      {
+        "item_id": 92,
+        "position": [
+          49,
+          47,
+          64
+        ],
+        "orientation": [
+          26,
+          35,
+          27
+        ]
+      },
+      {
+        "item_id": 93,
+        "position": [
+          86,
+          0,
+          64
+        ],
+        "orientation": [
+          14,
+          36,
+          30
+        ]
+      },
+      {
+        "item_id": 97,
+        "position": [
+          86,
+          26,
+          42
+        ],
+        "orientation": [
+          14,
+          19,
+          20
+        ]
+      },
+      {
+        "item_id": 100,
+        "position": [
+          79,
+          52,
+          30
+        ],
+        "orientation": [
+          12,
+          16,
+          34
+        ]
+      },
+      {
+        "item_id": 101,
+        "position": [
+          90,
+          45,
+          0
+        ],
+        "orientation": [
+          10,
+          13,
+          22
+        ]
+      },
+      {
+        "item_id": 104,
+        "position": [
+          0,
+          89,
+          64
+        ],
+        "orientation": [
+          36,
+          10,
+          30
+        ]
+      },
+      {
+        "item_id": 110,
+        "position": [
+          37,
+          22,
+          87
+        ],
+        "orientation": [
+          12,
+          42,
+          11
+        ]
+      },
+      {
+        "item_id": 112,
+        "position": [
+          36,
+          82,
+          82
+        ],
+        "orientation": [
+          42,
+          12,
+          11
+        ]
+      },
+      {
+        "item_id": 117,
+        "position": [
+          90,
+          68,
+          10
+        ],
+        "orientation": [
+          10,
+          31,
+          33
+        ]
+      },
+      {
+        "item_id": 119,
+        "position": [
+          86,
+          36,
+          62
+        ],
+        "orientation": [
+          12,
+          16,
+          34
+        ]
+      },
+      {
+        "item_id": 121,
+        "position": [
+          49,
+          24,
+          77
+        ],
+        "orientation": [
+          36,
+          13,
+          20
+        ]
+      },
+      {
+        "item_id": 126,
+        "position": [
+          90,
+          68,
+          43
+        ],
+        "orientation": [
+          10,
+          26,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "bin_id": 3,
+    "utilization": 0.476532,
+    "items": [
+      {
+        "item_id": 94,
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "orientation": [
+          42,
+          45,
+          10
+        ]
+      },
+      {
+        "item_id": 95,
+        "position": [
+          0,
+          45,
+          0
+        ],
+        "orientation": [
+          26,
+          35,
+          10
+        ]
+      },
+      {
+        "item_id": 96,
+        "position": [
+          26,
+          45,
+          0
+        ],
+        "orientation": [
+          28,
+          50,
+          20
+        ]
+      },
+      {
+        "item_id": 98,
+        "position": [
+          0,
+          0,
+          10
+        ],
+        "orientation": [
+          24,
+          36,
+          28
+        ]
+      },
+      {
+        "item_id": 99,
+        "position": [
+          24,
+          0,
+          10
+        ],
+        "orientation": [
+          19,
+          45,
+          11
+        ]
+      },
+      {
+        "item_id": 102,
+        "position": [
+          42,
+          0,
+          0
+        ],
+        "orientation": [
+          42,
+          45,
+          10
+        ]
+      },
+      {
+        "item_id": 103,
+        "position": [
+          43,
+          0,
+          10
+        ],
+        "orientation": [
+          32,
+          36,
+          24
+        ]
+      },
+      {
+        "item_id": 105,
+        "position": [
+          24,
+          0,
+          21
+        ],
+        "orientation": [
+          14,
+          22,
+          46
+        ]
+      },
+      {
+        "item_id": 106,
+        "position": [
+          38,
+          0,
+          34
+        ],
+        "orientation": [
+          37,
+          28,
+          24
+        ]
+      },
+      {
+        "item_id": 107,
+        "position": [
+          38,
+          0,
+          58
+        ],
+        "orientation": [
+          39,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 108,
+        "position": [
+          54,
+          45,
+          0
+        ],
+        "orientation": [
+          39,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 109,
+        "position": [
+          0,
+          45,
+          10
+        ],
+        "orientation": [
+          26,
+          31,
+          33
+        ]
+      },
+      {
+        "item_id": 111,
+        "position": [
+          26,
+          45,
+          20
+        ],
+        "orientation": [
+          31,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 113,
+        "position": [
+          26,
+          28,
+          40
+        ],
+        "orientation": [
+          42,
+          45,
+          17
+        ]
+      },
+      {
+        "item_id": 114,
+        "position": [
+          0,
+          0,
+          38
+        ],
+        "orientation": [
+          22,
+          18,
+          46
+        ]
+      },
+      {
+        "item_id": 115,
+        "position": [
+          0,
+          45,
+          43
+        ],
+        "orientation": [
+          19,
+          37,
+          36
+        ]
+      },
+      {
+        "item_id": 116,
+        "position": [
+          75,
+          0,
+          10
+        ],
+        "orientation": [
+          17,
+          45,
+          11
+        ]
+      },
+      {
+        "item_id": 118,
+        "position": [
+          0,
+          18,
+          38
+        ],
+        "orientation": [
+          22,
+          12,
+          46
+        ]
+      },
+      {
+        "item_id": 120,
+        "position": [
+          77,
+          0,
+          21
+        ],
+        "orientation": [
+          10,
+          45,
+          42
+        ]
+      },
+      {
+        "item_id": 122,
+        "position": [
+          0,
+          82,
+          0
+        ],
+        "orientation": [
+          22,
+          11,
+          46
+        ]
+      },
+      {
+        "item_id": 123,
+        "position": [
+          0,
+          0,
+          84
+        ],
+        "orientation": [
+          20,
+          41,
+          12
+        ]
+      },
+      {
+        "item_id": 124,
+        "position": [
+          20,
+          30,
+          57
+        ],
+        "orientation": [
+          18,
+          42,
+          28
+        ]
+      },
+      {
+        "item_id": 125,
+        "position": [
+          38,
+          0,
+          78
+        ],
+        "orientation": [
+          22,
+          36,
+          22
+        ]
+      },
+      {
+        "item_id": 127,
+        "position": [
+          57,
+          36,
+          20
+        ],
+        "orientation": [
+          13,
+          36,
+          20
+        ]
+      },
+      {
+        "item_id": 128,
+        "position": [
+          0,
+          41,
+          79
+        ],
+        "orientation": [
+          17,
+          36,
+          20
+        ]
+      }
+    ]
+  }
+]

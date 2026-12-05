@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local-only reference library and paper working files
+references/
+paper/figure_sources/
+paper/revision/archive/
+paper/revision/notes/
+paper/revision/figures/generated/
+paper/revision/final/reviews/
+paper/revision/final/response_letter.md
+paper/revision/final/manuscript_zh.docx
+paper/revision/final/manuscript_zh.md
+paper/revision/final/highlights.docx
+
+# Large or old experiment outputs
+outputs/archive/
+outputs/runs/
+outputs/exps/*.log
+outputs/exps/*smoke*.jsonl
+outputs/exps/x3_kmax_large_scan*.jsonl
+tmp/
+graphify-out/
+
+# Local packaging and archives
+all_packages.txt
+APP_README.md
+scripts/build_exe.bat
+scripts/start_app.bat

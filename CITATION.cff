@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Active Bins and Adaptive Weights: A Two-Layer EMS Approach for Online 3D Bin Packing"
+authors:
+  - family-names: Liu
+    given-names: Weizuo
+  - family-names: Yang
+    given-names: Jingshuai
+year: 2026
+url: "https://github.com/L15891324026/online-3d-bpp-ems-abs-awc"

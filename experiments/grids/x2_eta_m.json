@@ -1,0 +1,373 @@
+{
+  "datasets": [
+    {
+      "id": "recut_p0.50_s46",
+      "generator": "precut",
+      "items_path": "experiments/datasets/dataset_p0.50.json",
+      "n": 64,
+      "M": 2,
+      "seed_cut": 46,
+      "bin_size": [
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "algorithms": [
+    {
+      "id": "awc-eta0.01-m5",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.01,
+        "awc_window": 5,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.01-m10",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.01,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.01-m20",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.01,
+        "awc_window": 20,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.01-m30",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.01,
+        "awc_window": 30,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.02-m5",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.02,
+        "awc_window": 5,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.02-m10",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.02,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.02-m20",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.02,
+        "awc_window": 20,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.02-m30",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.02,
+        "awc_window": 30,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.05-m5",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 5,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.05-m10",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.05-m20",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 20,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.05-m30",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.05,
+        "awc_window": 30,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.1-m5",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.1,
+        "awc_window": 5,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.1-m10",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.1,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.1-m20",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.1,
+        "awc_window": 20,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.1-m30",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.1,
+        "awc_window": 30,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.2-m5",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.2,
+        "awc_window": 5,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.2-m10",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.2,
+        "awc_window": 10,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.2-m20",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.2,
+        "awc_window": 20,
+        "enforce_ems_containment": true
+      }
+    },
+    {
+      "id": "awc-eta0.2-m30",
+      "name": "EMS",
+      "config": {
+        "max_active_bins": 3,
+        "use_awc": true,
+        "use_abs": true,
+        "awc_init": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "awc_lr": 0.2,
+        "awc_window": 30,
+        "enforce_ems_containment": true
+      }
+    }
+  ],
+  "shuffle_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "output": "outputs/exps/x2_eta_m.jsonl",
+  "workers": 8
+}
