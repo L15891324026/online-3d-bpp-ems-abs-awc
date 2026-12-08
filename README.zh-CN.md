@@ -18,7 +18,6 @@
 - `scripts/`：实验运行、统计分析、论文绘图和仿真脚本。
 - `experiments/`：固定种子数据集、实验网格、生成脚本。
 - `outputs/exps/`：论文结果对应的 JSONL 实验日志。
-- `tests/`：单元测试和 golden 测试。
 
 不包含：
 
@@ -78,12 +77,6 @@ python scripts/make_graphical_abstract.py
 | `experiments/grids/x3_kmax_large.json` | K_max 敏感性，640 物品（表 8） |
 | `experiments/grids/x4_fixed_tuning.json` | 固定权重配置（附录 A） |
 | `experiments/grids/timing_x3_kmax_large.json` | 表 8 使用的受控计时运行 |
-
-## 测试
-
-```bash
-pytest -q
-```
 
 ## 引用
 

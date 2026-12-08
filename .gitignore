@@ -54,3 +54,6 @@ src/bpp/app.py
 
 # Manuscript files are kept local and are not part of the public code release
 paper/
+
+# Tests are kept local only
+tests/

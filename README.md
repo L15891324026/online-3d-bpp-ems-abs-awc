@@ -18,7 +18,6 @@ Included, limited to code and data used in the paper:
 - `scripts/`：experiment runner, statistical analysis, paper figure scripts, simulation scripts.
 - `experiments/`：fixed-seed datasets, experiment grids, generators.
 - `outputs/exps/`：JSONL experiment logs used for the results reported in the paper.
-- `tests/`：unit and golden tests.
 
 Not included:
 
@@ -78,12 +77,6 @@ python scripts/make_graphical_abstract.py
 | `experiments/grids/x3_kmax_large.json` | K_max sensitivity, 640 items (Table 8) |
 | `experiments/grids/x4_fixed_tuning.json` | Fixed-weight profiles (Appendix A) |
 | `experiments/grids/timing_x3_kmax_large.json` | Controlled timing run for Table 8 |
-
-## Tests
-
-```bash
-pytest -q
-```
 
 ## Citation
 
