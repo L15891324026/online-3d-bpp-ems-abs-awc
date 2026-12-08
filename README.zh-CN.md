@@ -8,16 +8,16 @@
 > Weizuo Liu, Jingshuai Yang  
 > School of Automobile, Chang'an University
 
-仓库包含基于 EMS 的在线三维装箱算法、活跃容器策略（ABS）、自适应权重控制器（AWC）、实验网格、部分实验日志与结果。
+仓库包含基于 EMS 的在线三维装箱算法、活跃容器策略（ABS）、自适应权重控制器（AWC）、实验网格，以及论文结果对应的实验日志。
 
 ## 仓库范围
 
-包含：
+仅包含论文使用的代码和数据：
 
 - `src/bpp/`：EMS、EP、HM 算法，可行性与稳定性检查、指标、数据集生成器、仿真工具。
 - `scripts/`：实验运行、统计分析、论文绘图和仿真脚本。
 - `experiments/`：固定种子数据集、实验网格、生成脚本。
-- `outputs/exps/`：论文使用的部分 JSONL 日志和汇总表。
+- `outputs/exps/`：论文结果对应的 JSONL 实验日志。
 - `tests/`：单元测试和 golden 测试。
 
 不包含：
@@ -71,18 +71,13 @@ python scripts/make_graphical_abstract.py
 
 | 文件 | 用途 |
 |---|---|
-| `experiments/grids/x0_base.json` | 基础 EMS 实验 |
-| `experiments/grids/x1a_abs.json` | ABS 对比 |
-| `experiments/grids/x1b_awc.json` | AWC 对比 |
-| `experiments/grids/x2_eta_m.json` | AWC 学习率与窗口网格 |
-| `experiments/grids/x3_kmax.json` | K_max 敏感性，128 物品 |
-| `experiments/grids/x3_kmax_large.json` | K_max 敏感性，640 物品 |
-| `experiments/grids/x4_fixed_tuning.json` | 固定权重配置 |
-| `experiments/grids/timing_x3_kmax_large.json` | 表 4/7 使用的受控计时运行 |
-| `outputs/exps/main_summary.md` | 主结果汇总 |
-| `outputs/exps/paired_stats.md` | 配对统计 |
-| `outputs/exps/sensitivity_summary.md` | 敏感度汇总 |
-| `outputs/exps/simulation_summary.md` | 动态堆叠汇总 |
+| `experiments/grids/x0_base_all.json` | 基础算法对比（表 4） |
+| `experiments/grids/x1a_abs.json` | ABS 对比（表 5） |
+| `experiments/grids/x1b_awc.json` | AWC 对比（表 6） |
+| `experiments/grids/x2_eta_m.json` | AWC 学习率与窗口网格（附录 A） |
+| `experiments/grids/x3_kmax_large.json` | K_max 敏感性，640 物品（表 8） |
+| `experiments/grids/x4_fixed_tuning.json` | 固定权重配置（附录 A） |
+| `experiments/grids/timing_x3_kmax_large.json` | 表 8 使用的受控计时运行 |
 
 ## 测试
 
